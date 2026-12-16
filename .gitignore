@@ -1,3 +1,6 @@
 *.o
 game
 menu_test
+leaderboard_test
+ui_and_board_test
+pause_bonus_test
